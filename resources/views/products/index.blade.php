@@ -4,8 +4,50 @@
     <title>Data Produk</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <!-- CSS TAMPILAN ESTETIK -->
+    <style>
+        body {
+            background: linear-gradient(
+                135deg,
+                #dbeafe,
+                #f0f9ff,
+                #cffafe
+            );
+            min-height: 100vh;
+        }
+
+        nav {
+            background: rgba(255,255,255,0.9);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.8);
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(30,64,175,0.08);
+        }
+
+        table {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(30,64,175,0.08);
+        }
+
+        th {
+            background: #1e40af;
+            color: white;
+            padding: 14px;
+        }
+
+        td {
+            padding: 14px;
+        }
+
+        tbody tr:hover {
+            background: #eff6ff;
+            transition: 0.2s;
+        }
+    </style>
 </head>
-<body class="p-6">
+<body class="min-h-screen p-6 bg-gradient-to-br from-blue-100 via-slate-100 to-cyan-100">
 
     <!-- MENU NAVIGASI -->
     <nav class="flex justify-between items-center bg-white shadow p-4 mb-6 rounded">
